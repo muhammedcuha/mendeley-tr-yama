@@ -1,4 +1,9 @@
 * text=auto
+# Kaynak dosyalar her ortamda LF: yerel ve GitHub derlemeleri bayt bayt aynı olsun
+*.js text eol=lf
+*.json text eol=lf
+*.tsv text eol=lf
+*.md text eol=lf
 *.cmd text eol=crlf
 *.bat text eol=crlf
 *.ps1 text eol=crlf
