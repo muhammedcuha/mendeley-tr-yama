@@ -1,0 +1,31 @@
+name: Sürüm yayımla
+
+# v1.0.0 gibi bir etiket gönderildiğinde kurulum programını derler ve GitHub Releases'a ekler.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Etiket ve package.json sürümü aynı mı?
+        shell: bash
+        run: test "v$(node -p "require('./package.json').version")" = "${GITHUB_REF_NAME}"
+      - name: Kurulum programını derle
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File tools/build-installer.ps1
+      - uses: softprops/action-gh-release@v2
+        with:
+          name: Mendeley TR Yama ${{ github.ref_name }}
+          body_path: .github/RELEASE_NOTES.md
+          files: |
+            dist/MendeleyTR-Kurulum-*.exe
+            dist/SHA256SUMS.txt

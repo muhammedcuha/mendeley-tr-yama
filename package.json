@@ -1,0 +1,19 @@
+{
+  "name": "mendeley-tr-yama",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mendeley Reference Manager için açılıp kapatılabilen gayriresmî Türkçe arayüz yaması",
+  "author": "Muhammed Çuha",
+  "homepage": "https://cuha.tr/lab/mendeley-tr",
+  "scripts": {
+    "build": "node tools/build.js",
+    "installer": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/build-installer.ps1",
+    "check": "node tools/check.js"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/muhammedcuha/mendeley-tr-yama.git"
+  },
+  "bugs": "https://github.com/muhammedcuha/mendeley-tr-yama/issues"
+}

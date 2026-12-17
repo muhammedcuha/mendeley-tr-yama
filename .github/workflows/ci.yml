@@ -1,0 +1,26 @@
+name: Derleme
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Yama ve kurulum programını derle
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File tools/build-installer.ps1
+      - name: Kurulum programı çalışıyor mu?
+        shell: powershell
+        run: |
+          $exe = Get-ChildItem dist\MendeleyTR-Kurulum-*.exe | Select-Object -First 1
+          $p = Start-Process $exe.FullName -ArgumentList '/kur','/sessiz' -Wait -PassThru
+          # Bu makinede Mendeley kurulu değil: beklenen çıkış kodu 2 (Mendeley bulunamadı)
+          if ($p.ExitCode -ne 2) { Get-Content "$env:TEMP\MendeleyTR-Kurulum.log" -ErrorAction SilentlyContinue; throw "Beklenmeyen çıkış kodu: $($p.ExitCode)" }
+          Write-Host "Tamam: Mendeley yokken kurulum güvenli biçimde durdu (kod 2)."

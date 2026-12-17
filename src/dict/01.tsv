@@ -1,0 +1,351 @@
+  Simply type the 	  Şunu yazmanız yeterli:
+ (opens in a new tab)	 (yeni sekmede açılır)
+ [has annotations]	 [açıklamaları var]
+ Actions	 İşlemler
+ all local	 tümü yerel
+ all remote	 tümü uzak
+ are indexed	 dizinlendi
+ Ask My Library	 Kütüphaneme Sor
+ by {0}	 – {0}
+ Copied to clipboard	 Panoya kopyalandı
+ from {0} group	 ({0} grubundan)
+ group collection	 grup koleksiyonu
+ in the search field, or select it from below.	 ifadesini arama alanına yazın ya da aşağıdan seçin.
+ in this collection, try another collection or different keywords.	 bu koleksiyonda bulunamadı; başka bir koleksiyon veya farklı anahtar kelimeler deneyin.
+ in this group collection, try another group collection or different keywords.	 bu grup koleksiyonunda bulunamadı; başka bir grup koleksiyonu veya farklı anahtar kelimeler deneyin.
+ in this group, try another group or different keywords.	 bu grupta bulunamadı; başka bir grup veya farklı anahtar kelimeler deneyin.
+ in your library.	 kütüphanenizde.
+ invites left	 davet hakkı kaldı
+ is about to be permanently deleted. Any associated annotations and links to Notebook will be lost. Any associated tabs will be closed.	 kalıcı olarak silinmek üzere. İlişkili tüm açıklamalar ve Not Defteri bağlantıları kaybolacak. İlişkili sekmeler kapatılacak.
+ is about to be permanently deleted. Members will no longer be able to access this group and all references and annotations in the group will be deleted.	 kalıcı olarak silinmek üzere. Üyeler bu gruba artık erişemeyecek ve gruptaki tüm referanslar ile açıklamalar silinecek.
+ is about to be permanently deleted. The references in this collection will remain in your library.	 kalıcı olarak silinmek üzere. Bu koleksiyondaki referanslar kütüphanenizde kalacak.
+ matching your query	 sorgunuzla eşleşen
+ of duplicates with the same DOI	 aynı DOI'ye sahip yinelenen
+ of the same reference	 aynı referansın
+ published data. You can compare the other 	 yayımlanmış veri. Diğer
+ references that contain experiments or studies to compare their methods, results and more.	 deney veya çalışma içeren referansı yöntemleri, sonuçları ve daha fazlası açısından karşılaştırabilirsiniz.
+ sync conflict	 eşitleme çakışması
+ these references 	 bu referansları
+ this reference 	 bu referansı
+ while your library is being indexed	 kütüphaneniz dizinlenirken
+ with annotations,	 açıklamalarla,
+, AI-generated	, yapay zekâ ile oluşturuldu
+, or go back to find the identifier.	 ya da geri dönüp tanımlayıcıyı bulun.
+, page 	, sayfa
+, under {0}	, {0} altında
+, you will no longer have access to the references in the group. Your name will be removed from any annotations you have created.	, gruptaki referanslara artık erişemeyeceksiniz. Oluşturduğunuz açıklamalardan adınız kaldırılacak.
+. If you close now, your progress will be lost.	. Şimdi kapatırsanız ilerlemeniz kaybolacak.
+(ArXivID, DOI, PMID or ISBN)	(ArXivID, DOI, PMID veya ISBN)
+(except for Duplicates).	(Yinelenenler hariç).
+{0} "{1}"{2} to "{3}"	{0} "{1}"{2} → "{3}"
+{0} (AI-generated)	{0} (yapay zekâ ile oluşturuldu)
+{0} column moved down.	{0} sütunu aşağı taşındı.
+{0} column moved up.	{0} sütunu yukarı taşındı.
+{0} column{1} selected from {2}. Use arrows to browse columns. Press Space or Enter to select or deselect them.	{2} sütun içinden {0} sütun seçildi. Sütunlarda gezinmek için okları kullanın. Seçmek veya seçimi kaldırmak için Boşluk ya da Enter'a basın.
+{0} created: {1}	{0} oluşturuldu: {1}
+{0} documents, sorted by {1}, {2}	{0} belge, {1} ölçütüne göre sıralı, {2}
+{0} et al.	{0} vd.
+{0} file{1} uploaded, {2} reference{3} generated	{0} dosya yüklendi, {2} referans oluşturuldu
+{0} hour ago	{0} saat önce
+{0} hours ago	{0} saat önce
+{0} is about to be permanently deleted.	{0} kalıcı olarak silinmek üzere.
+{0} is found in {1}	{0}, {1} içinde bulundu
+{0} members of {1}	{1} grubunun {0} üyesi
+{0} minute ago	{0} dakika önce
+{0} minutes ago	{0} dakika önce
+{0} more files	{0} dosya daha
+{0} of {1}	{0} / {1}
+{0} reasoning steps	{0} akıl yürütme adımı
+{0} reference list	{0} referans listesi
+{0} references	{0} referans
+{0} references can't be included in the comparison	{0} referans karşılaştırmaya dahil edilemiyor
+{0} references selected. Select all {1}	{0} referans seçildi. Tümünü seç ({1})
+{0} result{1} found	{0} sonuç bulundu
+{0} tag, press Enter to add more tags	{0} etiketi, daha fazla etiket eklemek için Enter'a basın
+{0} unresolved conflict{1}	{0} çözülmemiş çakışma
+{0}, {1} selected columns.	{0}, {1} seçili sütun.
+{0}, {1} uploaded.	{0}, {1} yüklendi.
+{0}, notebook page.	{0}, not defteri sayfası.
+{0}'s profile picture	{0} kullanıcısının profil fotoğrafı
+{0}'s user image	{0} kullanıcısının resmi
+1 more file	1 dosya daha
+A change in the copyright and/or ownership of the article or any of its content.	Makalenin veya içeriğinin herhangi bir bölümünün telif hakkı ve/veya sahipliğinde değişiklik.
+A journal/publisher/institution states that one or more authors violated one or more of the journal/publisher/institution's policy(ies). RW will use this reason when no other information about the correction/EOC/retraction is available (i.e., the notice only states that there was a breach of policy), or when the breach of policy (as an additional reason) cannot be addressed by existing reasons.	Bir dergi/yayıncı/kurum, bir veya daha fazla yazarın kendi politikalarını ihlal ettiğini belirtmektedir. RW bu gerekçeyi, düzeltme/EOC/geri çekme hakkında başka bilgi bulunmadığında (ör. bildirim yalnızca bir politika ihlali olduğunu belirtiyorsa) veya politika ihlali (ek gerekçe olarak) mevcut gerekçelerle karşılanamadığında kullanır.
+Abbreviate Journal Titles	Dergi Adlarını Kısalt
+About AI use	Yapay zekâ kullanımı hakkında
+Abstract	Özet
+Accept	Kabul et
+Accept invite	Daveti kabul et
+Access thousands of citation styles	Binlerce atıf stiline erişin
+Account	Hesap
+Account & Help	Hesap ve Yardım
+Account Settings	Hesap Ayarları
+Action you could take:	Yapabileceğiniz işlem:
+Active colour {0}	Etkin renk {0}
+Add	Ekle
+Add a comment...	Yorum ekleyin...
+Add a URL(s)	URL ekle
+Add abstract	Özet ekle
+Add access date (dd/mm/yyyy)	Erişim tarihi ekle (gg/aa/yyyy)
+Add additional information	Ek bilgi ekle
+Add another author	Başka bir yazar ekle
+Add another URL	Başka bir URL ekle
+Add arXiv ID	arXiv kimliği ekle
+Add assignee	Devralan ekle
+Add author(s)	Yazar(lar) ekle
+Add book	Kitap ekle
+Add chapter	Bölüm ekle
+Add citation key	Atıf anahtarı ekle
+Add Citation Style	Atıf Stili Ekle
+Add citation style from URL	URL'den atıf stili ekle
+Add city	Şehir ekle
+Add code	Kod ekle
+Add code page(s)	Kod sayfası ekle
+Add country	Ülke ekle
+Add custom style	Özel stil ekle
+Add day	Gün ekle
+Add department	Bölüm ekle
+Add distributor	Dağıtıcı ekle
+Add DOI	DOI ekle
+Add edition	Baskı ekle
+Add editor(s)	Editör(ler) ekle
+Add encyclopedia	Ansiklopedi ekle
+Add entry	Girdi ekle
+Add files	Dosya ekle
+Add general notes about this reference here	Bu referansla ilgili genel notlarınızı buraya ekleyin
+Add ISBN	ISBN ekle
+Add ISSN	ISSN ekle
+Add institution	Kurum ekle
+Add issue	Sayı ekle
+Add issuer	Yayımlayan ekle
+Add journal	Dergi ekle
+Add language	Dil ekle
+Add legislative body	Yasama organı ekle
+Add manual entry	Elle girdi ekle
+Add month	Ay ekle
+Add New Reference	Yeni Referans Ekle
+Add number	Numara ekle
+Add page(s)	Sayfa ekle
+Add PDFs to this reference or select another reference with PDFs to use the Reading Assistant.	Okuma Asistanı'nı kullanmak için bu referansa PDF ekleyin veya PDF içeren başka bir referans seçin.
+Add PII	PII ekle
+Add PMID	PMID ekle
+Add proceedings title	Bildiri kitabı adı ekle
+Add publication	Yayın ekle
+Add publication details	Yayın ayrıntılarını ekle
+Add publisher	Yayıncı ekle
+Add PUI	PUI ekle
+Add reference manually	Referansı elle ekle
+Add references	Referans ekle
+Add Scopus ID	Scopus kimliği ekle
+Add selected documents to collection	Seçili belgeleri koleksiyona ekle
+Add selected references to group	Seçili referansları gruba ekle
+Add series	Seri ekle
+Add SGR	SGR ekle
+Add source	Kaynak ekle
+Add statute number	Kanun numarası ekle
+Add tags	Etiket ekle
+Add this reference to favorites{0}	Bu referansı favorilere ekle{0}
+Add title	Başlık ekle
+Add to all references	Tüm referanslara ekle
+Add to collection	Koleksiyona ekle
+Add to Collection	Koleksiyona Ekle
+Add to group	Gruba ekle
+Add to Group	Gruba Ekle
+Add to Notebook	Not Defterine Ekle
+Add translator(s)	Çevirmen(ler) ekle
+Add type	Tür ekle
+Add type of work	Eser türü ekle
+Add URL	URL ekle
+Add URL(s)	URL ekle
+Add version	Sürüm ekle
+Add volume	Cilt ekle
+Add year	Yıl ekle
+Added	Eklendi
+Added by default	Varsayılan olarak eklendi
+Added by me	Benim eklediklerim
+added to	eklendi:
+Additional information	Ek bilgi
+Advanced Search	Gelişmiş Arama
+Afrikaans	Afrikaanca
+AI features via Leapspace	LeapSpace üzerinden yapay zekâ özellikleri
+AI in LeapSpace	LeapSpace'te yapay zekâ
+AI in Mendeley	Mendeley'de yapay zekâ
+AI responses may vary in quality.	Yapay zekâ yanıtlarının kalitesi değişkenlik gösterebilir.
+All {0} references successfully sent to LeapSpace: Compare Tables.	{0} referansın tümü LeapSpace: Karşılaştırma Tabloları'na başarıyla gönderildi.
+All conflicts resolved successfully	Tüm çakışmalar başarıyla çözüldü
+All files attached to reference downloaded	Referansa ekli tüm dosyalar indirildi
+All files downloaded	Tüm dosyalar indirildi
+All References	Tüm Referanslar
+All references downloaded successfully.	Tüm referanslar başarıyla indirildi.
+An email will be sent to each member with the invitation.	Her üyeye davetiye içeren bir e-posta gönderilecek.
+An error has occurred while synchronizing your data.	Verileriniz eşitlenirken bir hata oluştu.
+An error occurred while accessing the PDF.	PDF'ye erişilirken bir hata oluştu.
+An error occurred while looking up	Arama sırasında bir hata oluştu:
+An error occurred while looking up the {0} for “{1}”. Check the {2} and try again	“{1}” için {0} aranırken bir hata oluştu. {2} değerini kontrol edip yeniden deneyin
+An identifier for BibTeX entries	BibTeX girdileri için bir tanımlayıcı
+Annotation	Açıklama
+Any annotations you create in Mendeley Reference Manager will be synced automatically.	Mendeley Reference Manager'da oluşturduğunuz tüm açıklamalar otomatik olarak eşitlenir.
+Any of the data is unreliable.	Verilerin bir kısmı güvenilir değil.
+Any of the results and/or conclusions are unreliable.	Sonuçların ve/veya çıkarımların bir kısmı güvenilir değil.
+Any question, controversy or dispute about any human test or study subject(s).	İnsan deneklerle ilgili herhangi bir soru, tartışma veya anlaşmazlık.
+Any question, controversy or dispute about any non-human test or study subject(s).	İnsan dışı deneklerle ilgili herhangi bir soru, tartışma veya anlaşmazlık.
+Any question, controversy or dispute about any of the data.	Verilerle ilgili herhangi bir soru, tartışma veya anlaşmazlık.
+Any question, controversy or dispute about author(s), editor(s), any third party and/or peer reviewer(s) having affiliations with companies, associations or institutions that may serve to influence how they conduct their role in any part of the research and/or publication process(es).	Yazar(lar), editör(ler), üçüncü taraflar ve/veya hakemlerin, araştırma ve/veya yayın sürecindeki rollerini etkileyebilecek şirket, dernek veya kurumlarla bağlantıları hakkında herhangi bir soru, tartışma veya anlaşmazlık.
+Any question, controversy or dispute about authorship and/or affiliation, except for false/forged authorship or false/forged affiliation. False/forged authorship or false/forged affiliation are covered under their own reasons.	Sahte/uydurma yazarlık veya kurum bağlantısı dışında, yazarlık ve/veya kurum bağlantısı hakkında herhangi bir soru, tartışma veya anlaşmazlık. Sahte/uydurma yazarlık veya kurum bağlantısı kendi gerekçeleri altında ele alınır.
+Any question, controversy or dispute about balance or bias in any of the methods, analyses, results or any part of the published content. RW entries using this reason do not state or imply, nor should users infer, any intentionality.	Yöntemler, analizler, sonuçlar veya yayımlanan içeriğin herhangi bir bölümündeki denge ya da yanlılık hakkında herhangi bir soru, tartışma veya anlaşmazlık. Bu gerekçeyi kullanan RW kayıtları herhangi bir kasıt belirtmez veya ima etmez; kullanıcılar da kasıt çıkarmamalıdır.
+Any question, controversy or dispute about one or more images, or part(s) of one or more images.	Bir veya daha fazla görsel ya da görsellerin bölümleri hakkında herhangi bir soru, tartışma veya anlaşmazlık.
+Any question, controversy or dispute about published content, or undefined sections of it.	Yayımlanan içerik veya tanımlanmamış bölümleri hakkında herhangi bir soru, tartışma veya anlaşmazlık.
+Any question, controversy or dispute about references, citations, attributions, etc. This could include fabricated/falsified references, reference stacking, citing other work with an EOC or correction, etc.	Kaynaklar, atıflar, alıntılamalar vb. hakkında herhangi bir soru, tartışma veya anlaşmazlık. Uydurma/tahrif edilmiş kaynaklar, kaynak yığma, EOC veya düzeltme almış çalışmalara atıf yapma vb. bu kapsama girebilir.
+Any question, controversy or dispute about the results and/or conclusions.	Sonuçlar ve/veya çıkarımlar hakkında herhangi bir soru, tartışma veya anlaşmazlık.
+Any question, controversy or dispute about third party involvement.	Üçüncü taraf katılımı hakkında herhangi bir soru, tartışma veya anlaşmazlık.
+applied across all collections	tüm koleksiyonlara uygulandı
+Applying	Uygulanıyor
+Arabic	Arapça
+Article 1	Makale 1
+Article 2	Makale 2
+Article 3	Makale 3
+ArXiv ID	ArXiv Kimliği
+arXiv ID (arXiv identifier)	arXiv ID (arXiv tanımlayıcısı)
+As a free user, you can ask a limited number of questions each month. Upgrade anytime for unlimited access to Reading Assistant.	Ücretsiz kullanıcı olarak her ay sınırlı sayıda soru sorabilirsiniz. Okuma Asistanı'na sınırsız erişim için istediğiniz zaman yükseltin.
+Ask	Sor
+Ask LeapSpace	LeapSpace'e Sor
+Ask My Library	Kütüphaneme Sor
+Ask My Library preparation status	Kütüphaneme Sor hazırlık durumu
+Ask questions beyond your library	Kütüphanenizin ötesinde sorular sorun
+Assigned to collection {0}	{0} koleksiyonuna atandı
+Assignee	Devralan
+At least one prior notice for the article has been upgraded or updated with this notice.	Makaleye ait en az bir önceki bildirim bu bildirimle yükseltildi veya güncellendi.
+Author	Yazar
+Author Unresponsive	Yazar Yanıt Vermiyor
+Author(s)	Yazar(lar)
+Authors	Yazarlar
+available in Groups or Trash.	Gruplar veya Çöp Kutusu'nda mevcut.
+Back	Geri
+Back to {0}	{0} sayfasına dön
+Back to all pages	Tüm sayfalara dön
+Bad response	Kötü yanıt
+Balochi (Pakistan)	Beluççe (Pakistan)
+Basque	Baskça
+Bias Issues or Lack of Balance	Yanlılık Sorunları veya Denge Eksikliği
+BibTeX entries copied to clipboard.	BibTeX girdileri panoya kopyalandı.
+BibTeX Entry	BibTeX Girdisi
+BibTeX Entry copied	BibTeX Girdisi kopyalandı
+Bill	Yasa Tasarısı
+Bold	Kalın
+Book	Kitap
+Book Section	Kitap Bölümü
+Brahui	Brahuice
+Breach of Policy by Author	Yazar Tarafından Politika İhlali
+Breadcrumb	İçerik haritası
+Breadcrumbs	İçerik haritası
+Build your library with LeapSpace	Kütüphanenizi LeapSpace ile oluşturun
+Bulgarian	Bulgarca
+Bulk Action	Toplu İşlem
+By leaving the group, you will not be able to access group data, including all the discussions and documents. Your documents will still be present in Mendeley Reference Manager so they can be archived or exported.	Gruptan ayrılırsanız tüm tartışmalar ve belgeler dahil grup verilerine erişemezsiniz. Belgeleriniz arşivlenebilmesi veya dışa aktarılabilmesi için Mendeley Reference Manager'da kalmaya devam eder.
+Bypassing document editing tools, focusing on main content.	Belge düzenleme araçları atlanıyor, ana içeriğe odaklanılıyor.
+Cancel	İptal
+Cancel delete file confirmation modal	Dosya silme onay penceresini iptal et
+Case	Dava
+Catalan	Katalanca
+Change 	Değiştir
+Change active colour to {0}	Etkin rengi {0} olarak değiştir
+Change Citation Style	Atıf Stilini Değiştir
+Change color	Rengi değiştir
+Change folder...	Klasörü değiştir...
+Change highlight type	Vurgu türünü değiştir
+Change page settings	Sayfa ayarlarını değiştir
+Change reference type, {0}	Referans türünü değiştir, {0}
+Change to highlight rectangle	Dikdörtgen vurguya geç
+Change to highlight text	Metin vurgusuna geç
+Change to underline text	Metnin altını çizmeye geç
+change tool	aracı değiştir
+Changed	Değiştirildi
+Chapter	Bölüm
+Check the file exists.	Dosyanın var olduğunu kontrol edin.
+Chinese (PRC)	Çince (ÇHC)
+Chinese (Taiwan)	Çince (Tayvan)
+Choose a page in your Notebook or click "New page" below to add this highlight.	Bu vurguyu eklemek için Not Defterinizden bir sayfa seçin veya aşağıdan "Yeni sayfa"ya tıklayın.
+Choose folder to watch	İzlenecek klasörü seçin
+Citation Key	Atıf Anahtarı
+Citation style updated successfully.	Atıf stili başarıyla güncellendi.
+Cite as you write	Yazarken atıf yapın
+Cites Retracted Work	Geri Çekilmiş Çalışmaya Atıf Yapıyor
+City	Şehir
+Civil legal proceedings were instigated in response to the article and/or notice(s), or civil legal proceedings resulted in the correction/EOC/retraction/etc.	Makaleye ve/veya bildirim(ler)e yanıt olarak hukuk davası açıldı ya da hukuk davası düzeltme/EOC/geri çekme vb. ile sonuçlandı.
+Civil Proceedings	Hukuk Davası
+Clear all	Tümünü temizle
+Clear all selected documents	Tüm seçili belgeleri temizle
+Clear all selected groups	Tüm seçili grupları temizle
+Clear filters	Filtreleri temizle
+Clear search	Aramayı temizle
+Clear URL	URL'yi temizle
+Click "New page" below to start writing your thoughts.	Düşüncelerinizi yazmaya başlamak için aşağıdan "Yeni sayfa"ya tıklayın.
+Click on the star to mark a reference as a favorite.	Bir referansı favori olarak işaretlemek için yıldıza tıklayın.
+Close	Kapat
+Close {0}	{0} kapat
+Close account menu	Hesap menüsünü kapat
+Close compare in LeapSpace confirmation modal	LeapSpace'te karşılaştırma onay penceresini kapat
+Close conflict resolution	Çakışma çözümünü kapat
+Close delete collection confirmation modal	Koleksiyon silme onay penceresini kapat
+Close delete file confirmation modal	Dosya silme onay penceresini kapat
+Close delete group confirmation modal	Grup silme onay penceresini kapat
+Close delete page confirmation	Sayfa silme onayını kapat
+Close delete reference from group confirmation modal	Referansı gruptan silme onay penceresini kapat
+Close delete references confirmation modal	Referans silme onay penceresini kapat
+Close delete references from group confirmation modal	Referansları gruptan silme onay penceresini kapat
+Close dialogue	İletişim kutusunu kapat
+Close discard conflict selections confirmation	Çakışma seçimlerini iptal etme onayını kapat
+Close filters	Filtreleri kapat
+Close find in PDF	PDF'de bul'u kapat
+Close Info panel	Bilgi panelini kapat
+Close icon	Kapat simgesi
+Close leave group confirmation modal	Gruptan ayrılma onay penceresini kapat
+Close manual entry form	Elle girdi formunu kapat
+Close manual entry panel	Elle girdi panelini kapat
+Close notification	Bildirimi kapat
+Close preferences panel	Tercihler panelini kapat
+Close reference preview	Referans önizlemesini kapat
+Close select collections modal	Koleksiyon seçme penceresini kapat
+Close select groups modal	Grup seçme penceresini kapat
+Close success message	Başarı mesajını kapat
+Close tab	Sekmeyi kapat
+Close transfer and leave group modal	Devret ve gruptan ayrıl penceresini kapat
+Close transfer group ownership confirmation modal	Grup sahipliğini devretme onay penceresini kapat
+Code	Kod
+Code Page(s)	Kod Sayfası
+Code Pages	Kod Sayfaları
+Collaboration is key! Invite your collaborators through Preferences to any Group you create.	İş birliği önemlidir! Oluşturduğunuz herhangi bir Gruba ortaklarınızı Tercihler üzerinden davet edin.
+Collapse	Daralt
+Collapse collections	Koleksiyonları daralt
+Collection	Koleksiyon
+Collection name must contain 1 - 255 characters.	Koleksiyon adı 1 - 255 karakter içermelidir.
+collection selected	koleksiyon seçildi
+Collections	Koleksiyonlar
+collections selected	koleksiyon seçildi
+Columns	Sütunlar
+Command	Komut
+Comments	Yorumlar
+Compact view	Sıkışık görünüm
+Compare Experiments	Deneyleri Karşılaştır
+Compare Experiments from {0} {1}	{0} {1} içindeki Deneyleri Karşılaştır
+Compare in LeapSpace	LeapSpace'te karşılaştır
+Complaints about Author	Yazar Hakkında Şikâyetler
+Complaints about Company/Institution	Şirket/Kurum Hakkında Şikâyetler
+Complaints about one or more authors in addition to concerns about the original article. RW may also use this reason for cases in which something about one or more authors is called into question following any notice, i.e., when complaints escalate to being entirely author-based.	Özgün makaleyle ilgili endişelere ek olarak bir veya daha fazla yazar hakkındaki şikâyetler. RW bu gerekçeyi, herhangi bir bildirimin ardından yazarlarla ilgili bir konunun sorgulandığı, yani şikâyetlerin tamamen yazar odaklı hale geldiği durumlarda da kullanabilir.
+Complaints about one or more companies/institutions in addition to concerns about the original article. RW may also use this reason for cases in which something about one or more companies/institutions is called into question following any notice, i.e., when complaints escalate to being entirely company/institution-based.	Özgün makaleyle ilgili endişelere ek olarak bir veya daha fazla şirket/kurum hakkındaki şikâyetler. RW bu gerekçeyi, herhangi bir bildirimin ardından şirket/kurumlarla ilgili bir konunun sorgulandığı, yani şikâyetlerin tamamen şirket/kurum odaklı hale geldiği durumlarda da kullanabilir.
+Complaints about one or more third parties in addition to concerns about the original article. RW may also use this reason for cases in which something about one or more third parties is called into question following any notice, ie., when complaints escalate to being entirely third party-based.	Özgün makaleyle ilgili endişelere ek olarak bir veya daha fazla üçüncü taraf hakkındaki şikâyetler. RW bu gerekçeyi, herhangi bir bildirimin ardından üçüncü taraflarla ilgili bir konunun sorgulandığı, yani şikâyetlerin tamamen üçüncü taraf odaklı hale geldiği durumlarda da kullanabilir.
+Complaints about Third Party	Üçüncü Taraf Hakkında Şikâyetler
+Computer Program	Bilgisayar Programı
+Concerns/Issues about Animal Welfare	Hayvan Refahıyla İlgili Endişeler/Sorunlar
+Concerns/Issues about Article	Makaleyle İlgili Endişeler/Sorunlar
+Concerns/Issues About Authorship/Affiliation	Yazarlık/Kurum Bağlantısıyla İlgili Endişeler/Sorunlar
+Concerns/Issues About Data	Verilerle İlgili Endişeler/Sorunlar
+Concerns/Issues about Human Subject Welfare	İnsan Denek Refahıyla İlgili Endişeler/Sorunlar
+Concerns/Issues About Image	Görselle İlgili Endişeler/Sorunlar
+Concerns/Issues about Referencing/Attributions	Kaynak Gösterme/Atıflarla İlgili Endişeler/Sorunlar
+Concerns/Issues about Results and/or Conclusions	Sonuçlar ve/veya Çıkarımlarla İlgili Endişeler/Sorunlar
+Concerns/Issues about Third Party Involvement	Üçüncü Taraf Katılımıyla İlgili Endişeler/Sorunlar
+Concerns/Issues with Peer Review	Hakem Değerlendirmesiyle İlgili Endişeler/Sorunlar
+Conclusion	Sonuç
+Conference Proceedings	Konferans Bildirileri
+Confirm	Onayla

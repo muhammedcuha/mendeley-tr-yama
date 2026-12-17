@@ -1,0 +1,5 @@
+# Derleme çıktıları
+dist/
+build/
+node_modules/
+*.log

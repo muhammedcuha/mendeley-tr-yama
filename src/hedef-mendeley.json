@@ -1,0 +1,8 @@
+{
+  "_aciklama": "Mendeley kurulu olmayan ortamda (ör. GitHub Actions) derleme için hedef sürümün package.json alanları. Yükleyici açılışta kurulu sürümle eşitler.",
+  "name": "@mendeley-internal/desktop-reference-manager",
+  "productName": "Mendeley Reference Manager",
+  "version": "2.154.0",
+  "author": "Mendeley",
+  "description": "Desktop Reference Manager"
+}

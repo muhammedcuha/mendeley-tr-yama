@@ -1,0 +1,150 @@
+The login screen couldn't load.	Giriş ekranı yüklenemedi.
+Please wait while we try to reconnect...	Yeniden bağlanmaya çalışırken lütfen bekleyin...
+Sign in again	Yeniden oturum aç
+A newer version of Mendeley is available (version	Mendeley'in daha yeni bir sürümü mevcut (sürüm
+Update	Güncelle
+Your software is up to date.	Yazılımınız güncel.
+You are currently using the	Şu anda kullandığınız sürüm:
+beta version	beta sürümü
+Report an Issue	Sorun Bildir
+Terms & Conditions	Şartlar ve Koşullar
+Terms && Conditions	Şartlar ve Koşullar
+Copyright © 2026 Elsevier Ltd. or its licensors and contributors. All rights are reserved, including those for text and data mining, AI training, and similar technologies.	Telif Hakkı © 2026 Elsevier Ltd. veya lisans verenleri ve katkıda bulunanları. Metin ve veri madenciliği, yapay zekâ eğitimi ve benzeri teknolojilere ilişkin haklar dahil tüm hakları saklıdır.
+Your Mendeley software failed to update or check for updates.	Mendeley yazılımınız güncellenemedi veya güncellemeleri denetleyemedi.
+Download the latest version	En son sürümü indirin
+manually or	(elle) veya
+visit our Support Center	Destek Merkezimizi ziyaret edin
+Move it to the 'Applications' folder to get updates.	Güncelleme alabilmek için 'Uygulamalar' klasörüne taşıyın.
+You’ll be signed out, and your library will be restored from the cloud when you sign back in online. Any changes you made since your last sync will be lost. This action can’t be undone.	Oturumunuz kapatılacak ve çevrimiçi olarak yeniden oturum açtığınızda kütüphaneniz buluttan geri yüklenecek. Son eşitlemeden bu yana yaptığınız tüm değişiklikler kaybolacak. Bu işlem geri alınamaz.
+About Mendeley	Mendeley Hakkında
+Reset Mendeley	Mendeley'i Sıfırla
+Quit Mendeley	Mendeley'den Çık
+Hide Mendeley	Mendeley'i Gizle
+Export All	Tümünü Dışa Aktar
+Watch folder...	Klasör izle...
+Tools	Araçlar
+Help	Yardım
+Install Mendeley Web Importer	Mendeley Web Importer'ı Yükle
+Install Mendeley Cite for Microsoft Word	Microsoft Word için Mendeley Cite'ı Yükle
+Search for articles online	Çevrimiçi makale ara
+Check for duplicates	Yinelenenleri denetle
+Get Log File	Günlük Dosyasını Al
+Mendeley Reference Manager	Mendeley Reference Manager
+A new update is ready to install	Yeni bir güncelleme yüklenmeye hazır
+{appName} version {version} has been downloaded and will be automatically installed on exit	{appName} {version} sürümü indirildi ve çıkışta otomatik olarak yüklenecek
+All	Tümü
+None	Hiçbiri
+Yes	Evet
+OK	Tamam
+Ok	Tamam
+Done	Bitti
+Apply	Uygula
+Next	İleri
+Previous	Geri
+Retry	Yeniden dene
+Try again	Yeniden dene
+Remove	Kaldır
+Edit	Düzenle
+Open	Aç
+Copied	Kopyalandı
+Error	Hata
+Name	Ad
+Date	Tarih
+Date added	Eklenme tarihi
+Date Added	Eklenme Tarihi
+Last modified	Son değiştirilme
+Files attached	Ekli dosyalar
+Light	Açık
+System	Sistem
+Theme	Tema
+Font size	Yazı tipi boyutu
+Small	Küçük
+Medium	Orta
+Large	Büyük
+General	Genel
+Citation style	Atıf stili
+Citation Style	Atıf Stili
+Citation styles	Atıf stilleri
+Citation Styles	Atıf Stilleri
+Citation Language	Atıf Dili
+Citation language	Atıf dili
+Watched folders	İzlenen klasörler
+Watched Folders	İzlenen Klasörler
+Offline access	Çevrimdışı erişim
+Offline Access	Çevrimdışı Erişim
+Appearance	Görünüm
+Members	Üyeler
+Owner	Sahip
+Admin	Yönetici
+Member	Üye
+Role	Rol
+Invite	Davet et
+Annotations	Açıklamalar
+Notes	Notlar
+Details	Ayrıntılar
+Journal Title	Dergi Adı
+Pages	Sayfalar
+Read Status	Okunma Durumu
+Status	Durum
+Rating	Puan
+January	Ocak
+February	Şubat
+March	Mart
+April	Nisan
+May	Mayıs
+June	Haziran
+July	Temmuz
+August	Ağustos
+September	Eylül
+October	Ekim
+November	Kasım
+December	Aralık
+# Göreli zaman
+{0} {1} ago	{0} {1} önce
+{0} {1}s ago	{0} {1} önce
+second	saniye
+minute	dakika
+hour	saat
+day	gün
+week	hafta
+month	ay
+year	yıl
+# Parçalı metinler
+collection	koleksiyon
+group	grup
+{0} more	{0} tane daha
+# Üst veri paneli ve formlar
+Add {0} to this reference to update metadata from this identifier	Üst verileri bu tanımlayıcıdan güncellemek için bu referansa {0} ekleyin
+Authors: {0}	Yazarlar: {0}
+Editors: {0}	Editörler: {0}
+Translators: {0}	Çevirmenler: {0}
+Follow CSL rules	CSL kurallarına uy
+Use full journal titles	Dergi adlarının tamamını kullan
+Use abbreviated journal titles	Kısaltılmış dergi adlarını kullan
+reference type	referans türü
+title	başlık
+Author 1	Yazar 1
+journal	dergi
+pages	sayfalar
+from	başlangıç
+to	bitiş
+volume	cilt
+issue	sayı
+# Parçalı cümleler (satır içi öğeli)
+{0} set{1} of duplicates with the same DOI	Aynı DOI'ye sahip {0} yinelenen grubu
+No sets of duplicates with the same DOI	Aynı DOI'ye sahip yinelenen grubu yok
+This set contains {0} duplicates of the same reference	Bu grup aynı referansın {0} yinelenenini içeriyor
+{0} generated references already exist in your library.	Oluşturulan {0} referans kütüphanenizde zaten mevcut.
+{0} generated reference already exists in your library.	Oluşturulan {0} referans kütüphanenizde zaten mevcut.
+Added {0}	Eklenme: {0}
+{0} references selected	{0} referans seçildi
+{0} reference selected	{0} referans seçildi
+Drop files to add them to:{0}	Eklemek için dosyaları bırakın: {0}
+# Eşitleme durumu (ekran okuyucu metni + görünen metin birleşik gelir)
+Last sync: Last synced {0} minutes ago	Son eşitleme: {0} dakika önce
+Last sync: Last synced {0} minute ago	Son eşitleme: {0} dakika önce
+Last sync: Last synced {0} hours ago	Son eşitleme: {0} saat önce
+Last sync: Last synced {0} hour ago	Son eşitleme: {0} saat önce
+Last sync: Last synced on {0}	Son eşitleme: {0}
+Last sync: Synced	Son eşitleme: Eşitlendi
+Last sync: Syncing	Son eşitleme: Eşitleniyor
